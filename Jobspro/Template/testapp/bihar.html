@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <h1>Here Punes job</h1>
+    {% if date%}
+    <thead>
+        <th>Date</th>
+        <th>Company</th>
+        <th>title</th>
+            <th>address</th>
+            <th>salary</th>
+            <th>Email</th>
+            <th>phone</th>
+        
+    </thead>
+    {% for d in data %}
+        <tr>
+            <td>{{d.date}}</td>
+            <td>{{d.company}}</td>
+            <td>{{d.title}}</td>
+            <td>{{d.address}}</td>
+            <td>{{d.salary}}</td>
+            <td>{{d.email}}</td>
+            <td>{{d.phone}}</td>
+        </tr>
+        {% endfor %}
+    {% else %}
+    <p>Jobs not found</p>
+    {% endif %} 
+</body>
+</html>
